@@ -27,6 +27,13 @@ header {border: 1px solid #000;}
     justify-content: space-between;
     border: 1px solid red;
     position: relative;
+    transition: 0.5s;
+}
+.top-bar:hover {
+    /* calc() -> 속성값에서 사칙연산 가능 */
+    /* padding: calc(16px + 8px); */
+    padding-top: calc(16px + 8px);
+    padding-bottom: calc(16px + 8px);
 }
 .menu01 {
     border: 1px solid orange;
@@ -43,10 +50,14 @@ header {border: 1px solid #000;}
     line-height: 15px; /* 136.364% */
 }
 .menu02 {
-    background-color: orange;
+    background-color: #ececec;
+    border-top: 1px solid rgba(0, 0, 0, 0);
+    height: 0; transition: 0.5s;
     opacity: 0.3;
     font-size: 50px; font-weight: 700;
-    /* display: none; */
+    overflow: hidden;
+    /* display: none;
+    display: none;은 transition을 사용할 수 없음! */
     position: absolute;
     /* 상단바 안 구성요소가 많은경우 스크롤과 합쳐져 가로 스크롤 발성 가능성 높음
     width: 100%; */
@@ -56,7 +67,10 @@ header {border: 1px solid #000;}
 /* 이벤트 코드는 아래에 작성한다 -> 로딩 오류 조심 */
 /* menu01에 마우스를 올리면 menu02이 나타난다. */
 .menu01:hover > .menu02 {
-    display: block;
+    /* display: block; */
+    border-top: 1px solid rgba(0, 0, 0, 1);
+    height: 400px;
+
 }
 .logo-box {
     border: 1px solid orange;
