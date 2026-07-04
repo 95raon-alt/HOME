@@ -48,9 +48,10 @@ header {border: 1px solid #000;}
     font-size: 50px; font-weight: 700;
     /* display: none; */
     position: absolute;
-    width: 100%;
+    /* 상단바 안 구성요소가 많은경우 스크롤과 합쳐져 가로 스크롤 발성 가능성 높음
+    width: 100%; */
     /* top: 100%; -> top-bar높이값 */
-    left: 0; top: 100%;
+    left: 0; right: 0; top: 100%;
 }
 /* 이벤트 코드는 아래에 작성한다 -> 로딩 오류 조심 */
 /* menu01에 마우스를 올리면 menu02이 나타난다. */
@@ -59,8 +60,7 @@ header {border: 1px solid #000;}
 }
 .logo-box {
     border: 1px solid orange;
-    display: flex;
-    align-items: center;
+    display: flex; align-items: center;
 }
 .user-box {
     border: 1px solid orange;
