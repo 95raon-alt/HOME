@@ -55,7 +55,7 @@ header {border: 1px solid #000;}
     /* height: 0; */
     height: 400px; transition: 0.5s;
     opacity: 0.3;
-    font-size: 50px; font-weight: 700;
+    /* font-size: 50px; font-weight: 700; */
     overflow: hidden;
     /* display: none;
     display: none;은 transition을 사용할 수 없음! */
@@ -94,10 +94,27 @@ header {border: 1px solid #000;}
 .mn02-img-item img {
     width: 100%; height: 100%;
     object-fit: cover;
-} 
+}
 .mn02-nav {
-    background-color: green;
+    /* background-color: green; */
     flex-grow: 1;
+    display: flex; align-items: center;
+    justify-content: center;
+}
+.mn02-nav > ul {
+    display: flex; gap: 80px;
+    border: 1px solid #000;
+}
+/* .m02-item -> li */
+.m02-item > a {
+    font-size: 54px;
+    font-weight: 700;
+    color: #333;
+    transition: 0.3s;
+}
+.m02-item:hover > a {
+    color: blue;
+    text-decoration: underline;
 }
 .logo-box {
     border: 1px solid orange;
