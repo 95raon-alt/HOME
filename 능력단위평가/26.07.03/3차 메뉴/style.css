@@ -116,6 +116,31 @@ header {border: 1px solid #000;}
     color: blue;
     text-decoration: underline;
 }
+.m02-item {
+    border: 1px solid red;
+    position: relative;
+}
+.mn03-nav {
+    border: 1px solid orange;
+    position: absolute;
+    left: 0; right: 0; top: calc(100% + 20px);
+    /* display: flex; */
+    justify-content: space-between;
+    display: none;
+}
+.m02-item:hover> .mn03-nav {
+    display: flex;
+}
+.m03-item > a {
+    border: 1px solid green;
+    font-size: 24px; font-weight: 700;
+    color: #565656;
+    transition: 0.3S;
+}
+.m03-item:hover > a {
+    color: #333;
+    text-decoration: underline;
+} 
 .logo-box {
     border: 1px solid orange;
     display: flex; align-items: center;
